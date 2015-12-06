@@ -1,0 +1,1 @@
+Aplicación que nos brinda el estado de una cola según la ubicación que desees.
